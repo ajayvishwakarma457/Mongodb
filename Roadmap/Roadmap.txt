@@ -1,0 +1,77 @@
+10 years of experience Mongodb developer should have the skills
+
+🔑 Core MongoDB Skills
+
+  1. Advanced Schema Design
+    Deep knowledge of schema modeling (embedded vs referenced documents).
+    Trade-offs between normalized vs denormalized structures.
+    Handling large-scale collections with sharding and partitioning.
+
+  2. Indexing & Query Optimization
+    Creating compound, multikey, text, and geospatial indexes.
+    Query planning, execution stats, and performance tuning using explain().
+    Indexing strategies for high-throughput applications.
+
+  3. Aggregation Framework
+    Designing complex aggregation pipelines.
+    $lookup, $facet, $bucket, $graphLookup, and pipeline optimizations.
+    Real-world use in analytics, reporting, and ETL pipelines.
+
+  4. Transactions & Concurrency
+    Multi-document ACID transactions.
+    Optimistic concurrency control.
+    Retryable writes and session handling.
+
+  5. Replication & Sharding
+    Replica set configuration and election mechanics.
+    Designing sharded clusters (choosing shard keys wisely).
+    Balancing, chunk migrations, and handling hotspots.
+
+
+⚡ Performance & Scaling
+  Query performance debugging using profiler & logs.
+  Data partitioning strategies for big data (>TB scale).
+  Caching strategies with Redis or in-memory optimizations.
+  Connection pooling, load balancing, and horizontal scaling.
+
+🔐 Security & Compliance
+  Role-based access control (RBAC).
+  TLS/SSL encryption and client certificates.
+  Database auditing, logging, and compliance (GDPR, HIPAA, etc.).
+  Best practices for multi-tenant SaaS apps.
+
+🛠️ Integration & Ecosystem
+  Deep experience with Mongoose, Node.js, Java, Python, or Go drivers.
+  Experience with MongoDB Atlas (cloud-native features, global clusters).
+  Working with Change Streams (real-time apps).
+  Data migration pipelines (MongoDB → SQL, MongoDB → Data Lake).
+  Integration with Kafka, Spark, BI connectors.
+
+📊 Data Engineering & Analytics
+  Designing data pipelines with MongoDB.
+  Data modeling for reporting dashboards.
+  Experience with Atlas Data Lake, Atlas Search.
+  Knowledge of time-series collections.
+
+🧑‍💻 Software Engineering Practices
+  Clean code & modular architecture for MongoDB services.
+  Designing high-availability and disaster recovery systems.
+  DevOps automation (backup, restore, monitoring).
+  Experience with CI/CD pipelines, Terraform/Ansible for MongoDB infra.
+  Testing strategies: unit, integration, and mocking MongoDB.
+
+🌍 System Design & Leadership
+  Ability to design large-scale, distributed systems (millions of users).
+  Trade-offs: SQL vs NoSQL, when to use MongoDB vs relational DB.
+  Leading database migrations, version upgrades, and zero-downtime rollouts.
+  Mentoring junior developers and setting best practices.
+  Handling cross-team communication with backend, frontend, DevOps, and data engineering.
+
+📈 Soft & Business Skills
+  Translating business requirements into optimized data models.
+  Communicating trade-offs to non-technical stakeholders.
+  Estimating storage costs and optimizing for cloud pricing.
+  Documentation, knowledge sharing, and code reviews.
+
+✅ Summary:
+  A 10+ years MongoDB developer is not just a coder, but an architect-level engineer who can design, optimize, secure, and scale database systems for enterprise-level applications while guiding teams.
